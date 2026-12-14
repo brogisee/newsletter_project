@@ -1,0 +1,9 @@
+config.local.php
+*.log
+storage/attachments/
+.qa/
+.vs/
+uploads/news/*
+!uploads/news/.htaccess
+uploads/gallery/*
+!uploads/gallery/.htaccess
