@@ -8,19 +8,17 @@ Este documento reúne a organização do grupo, a estrutura do projeto e as inst
 
 ## Elementos do grupo
 
-- Elemento 1: [Nome e número de aluno]
-- Elemento 2: [Nome e número de aluno]
-- Elemento 3: [Nome e número de aluno]
+- Elemento 1: [Ibrahim Muftau]
+- Elemento 2: [Joel Vaz]
+- Elemento 3: [Miguel Almeida]
 
 ### Proposta de distribuição de tarefas
 
-A distribuição abaixo é uma proposta de organização. Os nomes e as tarefas devem ser ajustados de acordo com o contributo real de cada elemento.
-
 | Elemento | Área | Tarefas previstas |
 |---|---|---|
-| Elemento 1 | Interface | Preparar o mockup, trabalhar o HTML e o CSS e ajustar as páginas a diferentes ecrãs. |
-| Elemento 2 | Base de dados | Preparar o modelo ER, criar as tabelas e relações e organizar os dados no phpMyAdmin. |
-| Elemento 3 | Funcionalidades PHP | Trabalhar o registo, o início de sessão, a ligação à base de dados e as sugestões e moderação. |
+| Joel | Interface | Preparar o mockup, trabalhar o HTML e o CSS e ajustar as páginas a diferentes ecrãs. |
+| Miguel | Base de dados | Preparar o modelo ER, criar as tabelas e relações e organizar os dados no phpMyAdmin. |
+| Ibrahim | Funcionalidades PHP | Trabalhar o registo, o início de sessão, a ligação à base de dados e as sugestões e moderação. |
 
 A revisão das páginas, os testes manuais e a preparação da apresentação são tarefas a realizar em conjunto.
 
